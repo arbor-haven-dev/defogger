@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #3b82f6;
+  --primary-hover: #2563eb;
+  --status-production: #10b981;
+  --status-development: #f59e0b;
+  --status-planning: #6b7280;
+  --status-blocked: #ef4444;
+}
